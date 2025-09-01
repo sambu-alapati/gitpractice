@@ -1,1 +1,106 @@
-<p>hello world</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Git Commands Cheatsheet</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #1e1e1e;
+      color: #f5f5f5;
+      line-height: 1.6;
+      margin: 20px;
+    }
+    h1, h2 {
+      color: #00adb5;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    li {
+      background: #2b2b2b;
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 5px;
+    }
+    code {
+      background: #333;
+      color: #ffcc00;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🚀 Git Cheatsheet</h1>
+
+  <h2>🔹 Basic Commands</h2>
+  <ul>
+    <li><code>git --version</code> → check Git version</li>
+    <li><code>git init</code> → initialize new repo</li>
+    <li><code>git clone &lt;repo-link&gt;</code> → clone a repo</li>
+    <li><code>git status</code> → check changes</li>
+    <li><code>git add &lt;file-name&gt;</code> → stage file</li>
+    <li><code>git add .</code> → stage all changes</li>
+    <li><code>git commit -m "message"</code> → commit changes</li>
+  </ul>
+
+  <h2>🔹 Remote Repository</h2>
+  <ul>
+    <li><code>git remote add origin &lt;repo-link&gt;</code> → add remote</li>
+    <li><code>git remote -v</code> → view remotes</li>
+    <li><code>git push origin main</code> → push changes</li>
+    <li><code>git pull origin main</code> → pull changes</li>
+  </ul>
+
+  <h2>🔹 Branching</h2>
+  <ul>
+    <li><code>git branch</code> → list branches</li>
+    <li><code>git branch -M main</code> → rename to main</li>
+    <li><code>git checkout branch-name</code> → switch branch</li>
+    <li><code>git checkout -b branch-name</code> → create + switch</li>
+    <li><code>git branch -d branch-name</code> → delete local branch</li>
+    <li><code>git push origin --delete branch-name</code> → delete remote branch</li>
+  </ul>
+
+  <h2>🔹 Fetching & Merging</h2>
+  <ul>
+    <li><code>git fetch</code> → fetch updates</li>
+    <li><code>git fetch --all</code> → fetch from all remotes</li>
+    <li><code>git fetch --prune</code> → clean deleted remote branches</li>
+    <li><code>git merge branch-name</code> → merge into current branch</li>
+    <li><code>git diff branch-name</code> → show differences</li>
+  </ul>
+
+  <h2>🔹 Undo & Reset</h2>
+  <ul>
+    <li><code>git reset --hard HEAD</code> → discard all local changes</li>
+    <li><code>git reset &lt;file&gt;</code> → unstage file</li>
+    <li><code>git checkout -- &lt;file&gt;</code> → discard file changes</li>
+    <li><code>git revert commit-id</code> → undo commit safely</li>
+  </ul>
+
+  <h2>🔹 Stash (Temporary Save)</h2>
+  <ul>
+    <li><code>git stash</code> → save uncommitted changes</li>
+    <li><code>git stash list</code> → show stashes</li>
+    <li><code>git stash apply</code> → re-apply latest stash</li>
+    <li><code>git stash drop</code> → delete stash</li>
+  </ul>
+
+  <h2>🔹 Logs & History</h2>
+  <ul>
+    <li><code>git log</code> → show commit history</li>
+    <li><code>git log --oneline</code> → compact log</li>
+    <li><code>git log --graph --oneline --all</code> → visualize branches</li>
+  </ul>
+
+  <h2>🔹 Help</h2>
+  <ul>
+    <li><code>git help</code> → show help</li>
+    <li><code>git help &lt;command&gt;</code> → help for command</li>
+  </ul>
+</body>
+</html>
